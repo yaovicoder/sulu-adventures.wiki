@@ -5,6 +5,6 @@ This wiki documents battle-tested solutions for Sulu CMS challenges, born from m
 ## Series: Mastering Headless Dynamic Forms
 - [Setting Up Dynamic Forms in Sulu CMS](Setting-Up-Dynamic-Forms-in-Sulu-CMS)
 - [Handling Form Submissions with x-www-form-urlencoded](Handling-Form-Submissions-with-x-www-form-urlencoded)
-- [Enabling Headless JSON Form Submissions](Enabling-Headless-JSON-Form-Submissions)
+- [Enabling Headless JSON Form Submissions](nabling-Headless-JSON-Form-Submissions-in-Sulu-CMS)
 
 Contribute, share, and join the adventure to make Sulu CMS more accessible!
